@@ -1,16 +1,19 @@
-## Hi there 👋
+# IVA DESIGN LAB
 
-<!--
-**ivadesignlab/ivadesignlab** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Graphic Design · Prepress · Print Production
 
-Here are some ideas to get you started:
+A minimal portfolio site with a self-managed project library.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Editing projects
+
+1. Open https://app.pagescms.org/ and sign in with GitHub.
+2. Open the `ivadesignlab/ivadesignlab` repository.
+3. Choose **Projects**.
+4. Add a project, upload its image, choose a category and save.
+5. Saving commits the update to GitHub. Once the site is deployed, the change appears after the deployment finishes.
+
+Images are uploaded to `public/uploads` and served from `/uploads`.
+
+## Deployment
+
+This is a static site: publish the repository root with Cloudflare Pages using no build command and ` / ` as the output directory.
