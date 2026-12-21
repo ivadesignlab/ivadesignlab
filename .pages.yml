@@ -1,0 +1,29 @@
+
+media:
+  input: public/uploads
+  output: /uploads
+
+content:
+  - name: projects
+    label: Projects
+    type: file
+    path: data/projects.json
+    list: true
+    fields:
+      - name: title
+        label: Project title
+        type: string
+        required: true
+      - name: category
+        label: Category
+        type: string
+      - name: image
+        label: Main image
+        type: image
+        required: true
+      - name: description
+        label: Description
+        type: text
+      - name: year
+        label: Year
+        type: string
